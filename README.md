@@ -99,7 +99,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 ## 4. Peer-Reviewed Research Papers (2023–2026)
 
-> 📚 **Full 57-Paper Annotated Bibliography, CSV/BibTeX Catalog & 2023–2026 Literature Survey**: **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)** ([English Survey](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY.md) · [中文体系化综述与逐篇深度解读](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md))
+> 📚 **Full 60-Paper Annotated Bibliography, CSV/BibTeX Catalog & 2023–2026 Literature Survey**: **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)** ([English Survey](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY.md) · [中文体系化综述与逐篇深度解读](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md))
 
 ### Foundational GEO & Retrieval Mechanics
 
@@ -112,6 +112,8 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[Search-o1: Agentic Search-Enhanced Large Reasoning Models](https://arxiv.org/abs/2501.05366)** *(arXiv 2025)* — Details how reasoning LLMs iteratively trigger multi-step web searches during inference to resolve knowledge gaps.
 - **[Generative AI Search Boosts Perceived Result Quality Regardless of Information Availability](https://arxiv.org/abs/2612.08402)** *(arXiv 2026 · Cornell Tech)* — Audits Google AI Overviews across 3,000+ U.S. counties plus an `N = 1,971` RCT, showing AIOs raise perceived credibility while cutting click propensity on cited sources even in information-sparse environments.
 - **[Auditing Generative Engine Optimization in Crypto-Asset Markets](https://doi.org/10.3390/data11120330)** *(Data / MDPI 2026 · 683 Hosts)* — Open RFC 9309 `robots.txt` and `/llms.txt` audit across 683 crypto hosts and 5 generative engines, finding rare AI crawler blocking and no significant association between `/llms.txt` licence claims and engine answers.
+- **[Optimizing Educational Content for AI Citation: A Multi-Design Field Study](https://doi.org/10.3390/bdcc10120423)** *(Big Data and Cognitive Computing / MDPI 2026 · 630 Pages, 18-Month RCT)* — Multi-design field experiment across 4 generative AI official APIs showing a bundled GEO package (JSON-LD, entity optimization, citation enrichment, content expansion) lifted pooled exact-URL citations by `+210.2%` (`1.08 → 3.35`/page/month; corroborated by PSM/ITS/RDD).
+- **[Routed Through the Map: Where an LLM Answer Engine Sends Users for Local-Business Queries](https://doi.org/10.5281/zenodo.24961118)** *(Zenodo Preprint 2026 · 560 Local Queries)* — Bilingual audit (`3,350` links + repeat run) finding `90.5%` of local-business links from OpenAI web search route to generated Google Maps search URLs rather than publisher websites (`98.6%` for `"best"` queries), defining a key boundary for local-service GEO.
 
 ### Knowledge Conflicts, Trust & Adversarial Robustness
 
