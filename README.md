@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_CN.md">简体中文</a> · <a href="./benchmarks/README.md">Open CSV Benchmarks</a> · <a href="./reference/ai-crawlers-matrix.md">AI Crawlers Matrix</a> · <a href="./templates/">Production Templates</a>
+  <strong>English</strong> · <a href="./README_CN.md">简体中文</a> · <a href="./benchmarks/README.md">Open CSV Benchmarks</a> · <a href="./reference/ai-crawlers-matrix.md">AI Crawlers Matrix</a> · <a href="./templates/">Production Templates</a> · <a href="https://www.innflows.com/tools/ai-readiness-checker">Free Web Checker</a>
 </p>
 
 > A curated, engineering-first handbook and open benchmark hub for **Generative Engine Optimization (GEO)** and **Answer Engine Optimization (AEO)**—measuring and improving how brands, products, and technical documentation are discovered, retrieved, and cited across **ChatGPT Search, Google Gemini, Google AI Overviews, Google AI Mode, Perplexity, Claude, Copilot, Grok, DeepSeek, and Qwen**.
@@ -95,6 +95,22 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 > **Key Failure Modes Observed**: `0%` (`0/95`) block AI search crawlers in `robots.txt`, yet **`7%` (`7/100`) silently block non-JS HTTP agents at the CDN/WAF edge** (`HTTP 403/429`), **`5%` serve SPA `text/html` soft-200 shells on `/llms-full.txt`**, and **`76.3%` of reachable SaaS homepages omit `SoftwareApplication` JSON-LD**.
 
+### Dataset C — Cross-Industry AI Crawler & Search Readiness (`N = 250` Top Websites Across 5 Industries, Dec 2026)
+
+- **CSV Files**: [`benchmarks/cross-industry-ai-readiness-250-domains-2026.csv`](./benchmarks/cross-industry-ai-readiness-250-domains-2026.csv) · [`benchmarks/cross-industry-ai-readiness-summary-2026.csv`](./benchmarks/cross-industry-ai-readiness-summary-2026.csv)
+- **Full Study**: [The 2026 State of AI Crawler & Search Readiness: Live Technical Audit of 250 Top Websites Across 5 Industries](https://www.innflows.com/blog/seo/state-of-ai-crawler-search-readiness-250-website-benchmark-2026)
+
+| Industry Cohort (`n = 50` each) | Plain HTTP `200` | Valid `/llms.txt` | `GPTBot` Disallowed | `OAI-SearchBot` Disallowed | JSON-LD (`% of Reachable`) | Mean Reachable Score (`/100`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **B2B SaaS & DevTools** | **`92.0%`** (46/50) | **`72.0%`** (36/50) | `2.0%` (1/50) | `2.0%` (1/50) | **`84.8%`** (39/46) | **`93.8`** |
+| **AI & Tech Platforms** | `84.0%` (42/50) | `40.0%` (20/50) | `4.0%` (2/50) | `2.0%` (1/50) | `64.3%` (27/42) | `82.9` |
+| **Fintech, Travel & Enterprise** | `68.0%` (34/50) | `36.0%` (18/50) | `4.0%` (2/50) | **`0.0%`** (0/50) | `64.7%` (22/34) | `81.1` |
+| **News, Media & Publishing** | `62.0%` (31/50) | `12.0%` (6/50) | **`40.0%`** (20/50) | **`20.0%`** (10/50) | `77.4%` (24/31) | `72.9` |
+| **E-commerce & DTC Retail** | `48.0%` (24/50) | `16.0%` (8/50) | `6.0%` (3/50) | `2.0%` (1/50) | `50.0%` (12/24) | `71.4` |
+| **All 250 Audited Websites** | **`70.8%` (177/250)** | **`35.2%` (88/250)** | **`11.2%` (28/250)** | **`5.2%` (13/250)** | **`70.1%` (124/177)** | **`82.1`** |
+
+> **Key Cross-Industry Takeaways**: `15` major publishers and platforms explicitly disallow `GPTBot` pre-training while keeping `OAI-SearchBot` open for live search citations; `8.0%` (`20/250`) return `HTTP 200` HTML SPA shells on `/llms.txt` instead of plaintext Markdown; and `23.6%` return non-200 HTTP codes (`401/403/405/429`) to plain non-browser fetches.
+
 ---
 
 ## 4. Peer-Reviewed Research Papers (2023–2026)
@@ -136,6 +152,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 ### Empirical Industry Benchmarks
 
+- **[The 2026 State of AI Crawler & Search Readiness (`250` Top Websites Across 5 Industries)](https://www.innflows.com/blog/seo/state-of-ai-crawler-search-readiness-250-website-benchmark-2026)** *(Innflows Research, Dec 2026)* — Cross-industry live audit of `robots.txt` training-vs-search splits, CDN/WAF non-browser blocks, `/llms.txt` SPA soft-404s, and JSON-LD entity graphs.
 - **[How ChatGPT and Gemini Actually Search the Web (`36,000+` Native Fan-Out Queries)](https://www.innflows.com/blog/seo/how-chatgpt-and-gemini-search-the-web-36k-query-study)** *(Innflows Research, Nov 2026)* — Provider-trace study of query budgets, `44.5%` vs. `0.0%` `site:` asymmetry, and the Brand Prior Gate.
 - **[State of B2B SaaS AI Search Readiness (`100` Public Websites Audited)](https://www.innflows.com/blog/seo/state-of-b2b-saas-ai-search-readiness-100-website-study)** *(Innflows Research, Nov 2026)* — Stratified HTTP, `robots.txt`, `/llms.txt`, WAF, and JSON-LD audit across five SaaS verticals.
 - **[2026 AEO / GEO Benchmarks Report](https://www.conductor.com/academy/aeo-geo-benchmarks-report/)** *(Conductor, 2026)* — Large-scale referral traffic and AI citation share analysis across `13,770` enterprise domains.
@@ -147,7 +164,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 ### 6.1 Open-Source CLI Audits, Evals & MCP Servers
 
-- **[`innflows/website-ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit)** *(MIT · Node.js & Python · Official MCP Registry `io.github.innflows/ai-readiness-audit`)* — Zero-dependency CLI (`npx @innflows/ai-readiness-audit <url>`) and stdio **Model Context Protocol (MCP) server** running a deterministic check across 14 AI crawlers in `robots.txt`, `/llms.txt` soft-404 detection, `/sitemap.xml`, SSR HTML visible character extractability, security headers, and `Schema.org` JSON-LD entity graphs.
+- **[`innflows/website-ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit)** *(MIT · Node.js & Python · Official MCP Registry `io.github.innflows/ai-readiness-audit` · [Free Web Checker](https://www.innflows.com/tools/ai-readiness-checker))* — Zero-dependency CLI (`npx @innflows/ai-readiness-audit <url>`) and stdio **Model Context Protocol (MCP) server** running a deterministic check across 14 AI crawlers in `robots.txt`, `/llms.txt` soft-404 detection, `/sitemap.xml`, SSR HTML visible character extractability, security headers, and `Schema.org` JSON-LD entity graphs.
 - **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** *(MIT · Claude Code plugin)*. Audits crawlability and internal links, drafts Schema.org JSON-LD, and writes or maintains llms.txt. The plugin is free and requires Claude Code.
 - **[`AnswerDotAI/llms-txt`](https://github.com/AnswerDotAI/llms-txt)** *(Apache-2.0)* — Reference specification, parser, and context-generation utilities for `/llms.txt`.
 - **[`danishashko/geo-aeo-tracker`](https://github.com/danishashko/geo-aeo-tracker)** *(Open Source)* — Self-hosted BYOK dashboard for running local prompt visibility checks across LLM APIs.
@@ -160,7 +177,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 | Platform | Core AI Surfaces Tracked | Cited URL Inspection | Technical Website AI Audit & Optimization Loop | Public Pricing Model (Verified Nov 2026) |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Innflows](https://www.innflows.com)** | ChatGPT, Gemini, Google AI Overviews, Google AI Mode, Grok, DeepSeek, Qwen *(+ APAC edition)* | Yes — archived full response + prompt-level cited URLs & 5D FLOWS trust scores | **Yes** — 18-check Website AI-Readiness Audit + AI content studio + [Shopify app](https://apps.shopify.com/website-audit) + [open-source CLI/MCP](https://github.com/innflows/website-ai-readiness-audit) | **Self-serve $99/mo** (Starter) · **$399/mo** (Pro) · Enterprise Custom |
+| **[Innflows](https://www.innflows.com)** ([Innflows on G2](https://www.g2.com/products/innflows/reviews)) | ChatGPT, Gemini, Google AI Overviews, Google AI Mode, Grok, DeepSeek, Qwen *(+ APAC edition)* | Yes — archived full response + prompt-level cited URLs & 5D FLOWS trust scores | **Yes** — 18-check Website AI-Readiness Audit + [free single-URL web checker](https://www.innflows.com/tools/ai-readiness-checker) + AI content studio + [Shopify app](https://apps.shopify.com/website-audit) + [open-source CLI/MCP](https://github.com/innflows/website-ai-readiness-audit) | **Self-serve $99/mo** (Starter) · **$399/mo** (Pro) · Enterprise Custom |
 | **[Semrush (SEO + AI Search)](https://www.semrush.com/ai-seo/overview/)** | ChatGPT, Gemini, Google AI Overviews / AI Mode *(Perplexity on select tiers)* | Yes — cited domains & URLs in Brand Performance | **Yes** — integrated with Semrush Site Audit & organic SEO suite | **Self-serve from $199/mo** ($165.17/mo annual) · Pro+ $299/mo · Enterprise AIO |
 | **[Ahrefs Brand Radar](https://ahrefs.com/brand-radar)** | Google AI Overviews, ChatGPT, Gemini, Perplexity, Microsoft Copilot | Yes — cited domains & pages across 581M+ search-backed prompts | Paired with Ahrefs Site Audit (no native GEO content studio) | Add-on modules from **$50–$199/mo** |
 | **[Profound](https://www.tryprofound.com)** | Up to 10 Answer Engines incl. ChatGPT, Gemini, AIO, AI Mode, Perplexity, Claude, Copilot | Yes — Citation Analytics + CDN/server-log Agent Analytics | **Yes** — credit-based AI Marketer & custom enterprise workflows | **Enterprise Custom** (self-serve brand tiers retired Sept 2026) |
@@ -171,7 +188,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 | **[Conductor](https://www.conductor.com)** | Enterprise AEO / AI search + traditional organic SEO | Yes — enterprise citation & referral intelligence | **Yes** — enterprise technical SEO + content intelligence | Enterprise Custom |
 | **[Lanesra AI](https://lanesra.ai)** | ChatGPT, Gemini, Google AI, Perplexity (core models; more models available as add-ons) | Source and citation tracking | Optimization recommendations (suggested next steps per topic) | Public pricing: from €60/mo excl. VAT (60 prompts, 3 models); 3-day free trial |
 
-*(For deeper procurement breakdowns, see [7 GEO Platforms Compared](https://www.innflows.com/blog/seo/how-to-choose-geo-tools-for-ai-search-visibility-monitoring) and [Profound Pricing & 5 Self-Serve Alternatives](https://www.innflows.com/blog/seo/profound-pricing-and-alternatives-2026).)*
+*(For deeper procurement breakdowns, see [GEO Audit Tools for Technical SEO: 8 Platforms Compared](https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026), [7 GEO Platforms Compared](https://www.innflows.com/blog/seo/how-to-choose-geo-tools-for-ai-search-visibility-monitoring), and [Profound Pricing & 5 Self-Serve Alternatives](https://www.innflows.com/blog/seo/profound-pricing-and-alternatives-2026).)*
 
 ---
 
@@ -187,7 +204,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 ## 8. 10-Point Technical AI-Readiness Checklist
 
-Run an instant automated check in your terminal before manual review:
+Run an instant automated check in your browser ([Free Website AI-Readiness Checker](https://www.innflows.com/tools/ai-readiness-checker), no signup) or terminal before manual review:
 
 ```bash
 npx @innflows/ai-readiness-audit https://yourdomain.com
