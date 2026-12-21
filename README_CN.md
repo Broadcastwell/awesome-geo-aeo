@@ -101,6 +101,7 @@
 - **[`llms.txt` 官方协议提案 (`llmstxt.org`)](https://llmstxt.org/)** — 面向大语言模型提供轻量级 Markdown 站点索引的社区标准。
 - **[RFC 9309 — Robots 排除协议国际标准](https://www.rfc-editor.org/rfc/rfc9309.html)** — 包含最长路径匹配优先级与 `$` 结尾锚点规范（如 `Allow: /$`）。
 - **[Conductor 2026 AEO / GEO 行业基准报告](https://www.conductor.com/academy/aeo-geo-benchmarks-report/)** — 覆盖 `13,770` 个企业域名的 AI 引流占比与转化分析。
+- **[Staila 会计软件 AI 推荐实证研究（50 题 / 150 份回答）](https://staila.app/reports/accounting-software)** *(Staila, 2026-12)* — 基于 ChatGPT、Gemini 与 Claude 官方 API 评测 50 个中小企业采购问题：前五品牌占 `70%` 提及量，QuickBooks 在 `141` 份回答中 `88` 次居首；逐条回答 CSV 数据以 CC BY 4.0 开源发布于 [Hugging Face](https://huggingface.co/datasets/staila/ai-recommendations-accounting-software)。
 
 ---
 
@@ -112,7 +113,7 @@
 - **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** *(MIT 开源 · Claude Code 插件)*. 检查网站的可抓取性和站内链接，起草 Schema.org JSON-LD，并编写或维护 llms.txt。插件本身免费，需要 Claude Code。
 - **[`AnswerDotAI/llms-txt`](https://github.com/AnswerDotAI/llms-txt)** *(Apache-2.0)* — `/llms.txt` 官方参考解析器与上下文生成脚本。
 - **[`danishashko/geo-aeo-tracker`](https://github.com/danishashko/geo-aeo-tracker)** — 支持自带 API Key 本地自托管的基础可见度看板。
-- **[`CancelYourSaas/seo-mcp`](https://github.com/CancelYourSaas/seo-mcp)** *(MIT 开源 · Node.js stdio MCP Server · npm `@cancelyoursaas/seo-mcp`)* — 本地运行的免费 SEO 与 AI 可见度 MCP Server：Google Search Console 与 GA4 报告、Bing Webmaster Tools 与 IndexNow、遵循 robots 的站点爬虫（死链、重定向、标题与 meta、canonical、noindex、孤立页、结构化数据）、AI 就绪度评分（AI 爬虫访问、纯 JS 内容、结构化数据、`llms.txt`、新鲜度），以及 ChatGPT / Claude / Perplexity 的 AI 可见度检查；`seo_audit` 将以上结果汇总为按优先级排序的行动清单，使用你自己的 API Key 在本地运行。
+- **[`CancelYourSaas/seo-mcp`](https://github.com/CancelYourSaas/seo-mcp)** *(MIT 开源 · Node.js stdio MCP Server · npm `@cancelyoursaas/seo-mcp`)* — 自带 API Key 本地运行的免费 SEO 与 AI 可见度 MCP Server，集成 GSC/GA4/Bing Webmaster 报告、技术站内爬虫、AI 就绪度评分（`llms.txt`、爬虫权限、结构化数据）及 ChatGPT / Claude / Perplexity 可见度检查。
 
 ### 6.2 多引擎商业化 GEO / AEO 平台客观对比（2026 年 11 月公开核验）
 
