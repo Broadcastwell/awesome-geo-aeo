@@ -115,7 +115,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 ## 4. Peer-Reviewed Research Papers (2023–2026)
 
-> 📚 **Full 60-Paper Annotated Bibliography, CSV/BibTeX Catalog & 2023–2026 Literature Survey**: **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)** ([English Survey](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY.md) · [中文体系化综述与逐篇深度解读](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md))
+> 📚 **Full 72-Paper Annotated Bibliography, CSV/BibTeX Catalog & 2023–2026 Literature Survey**: **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)** ([English Survey](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY.md) · [中文体系化综述与逐篇深度解读](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md))
 
 ### Foundational GEO & Retrieval Mechanics
 
@@ -130,6 +130,12 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[Auditing Generative Engine Optimization in Crypto-Asset Markets](https://doi.org/10.3390/data11120330)** *(Data / MDPI 2026 · 683 Hosts)* — Open RFC 9309 `robots.txt` and `/llms.txt` audit across 683 crypto hosts and 5 generative engines, finding rare AI crawler blocking and no significant association between `/llms.txt` licence claims and engine answers.
 - **[Optimizing Educational Content for AI Citation: A Multi-Design Field Study](https://doi.org/10.3390/bdcc10120423)** *(Big Data and Cognitive Computing / MDPI 2026 · 630 Pages, 18-Month RCT)* — Multi-design field experiment across 4 generative AI official APIs showing a bundled GEO package (JSON-LD, entity optimization, citation enrichment, content expansion) lifted pooled exact-URL citations by `+210.2%` (`1.08 → 3.35`/page/month; corroborated by PSM/ITS/RDD).
 - **[Routed Through the Map: Where an LLM Answer Engine Sends Users for Local-Business Queries](https://doi.org/10.5281/zenodo.24961118)** *(Zenodo Preprint 2026 · 560 Local Queries)* — Bilingual audit (`3,350` links + repeat run) finding `90.5%` of local-business links from OpenAI web search route to generated Google Maps search URLs rather than publisher websites (`98.6%` for `"best"` queries), defining a key boundary for local-service GEO.
+- **[Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges](https://arxiv.org/abs/2612.24877)** *(AAAI 2027 FrontierIR Workshop · CUHK-Shenzhen)* — Synthesizes how neural retrievers, rerankers, and LLM judges systematically favor LLM-rewritten prose across `16` datasets, early-document evidence across `10` languages, and verbose descriptions (`+38%` selection odds per SD), while showing fact-altering rewrites degrade answer accuracy by `>10` points.
+- **[What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO](https://arxiv.org/abs/2612.20318)** *(arXiv 2026 · `60,480` Brand Checks)* — Pre-registered variance decomposition showing `51.4%` of visibility variance is brand identity and `29.6%` is brand-by-question fit (`3.0%` calendar day); a 20-prompt panel requires an `18.1 pp` change (`30.6 pp` if prompts change) to exceed noise, and minor model upgrades shift brand rankings (`τ_b = 0.78` vs. `0.90`).
+- **[Query Trees: A Measurement Theory for Auditing Brands in Generative Answers](https://arxiv.org/abs/2612.22548)** *(arXiv 2026 · `11,376` Answers Across 3 Engines)* — Proves text/embedding similarity fails to predict answer-distribution equivalence, repeating identical phrasings cannot reduce error below the between-phrasing variance floor, and `±10`-point KPI precision holds at root/category rollups rather than single leaf phrasings.
+- **[Understanding ChatGPT Citations: Evidence from Production Web Search Across Model Generations](https://arxiv.org/abs/2610.15382)** *(arXiv 2026 v2 · `GPT-5.2` to `GPT-5.5`)* — Traces production ChatGPT Web from query rewrite to final citation: *Thinking* models run multi-round web searches while *Instant* runs single-shot, video/forum hosts lag after retrieval, and Google + OpenAI Responses API proxies recall only `~25%` of exact cited URLs while aligning much more closely at hostname/entity levels (`AUC > 0.74` within retrieved candidates).
+- **[What Drives AI Citations? Content, Retrieval and Model Knowledge in GEO](https://arxiv.org/abs/2610.15033)** *(arXiv 2026 · Univ. of Toronto, `158,099` Answers & `468,037` Citations)* — Within-domain fixed-effects panel showing retrieval-replay variables explain `~32%` of intra-site page citation variance vs. `~2.8%` for surface formatting features once domain authority is held constant.
+- **[What does `utm_source=chatgpt.com` on a visit prove? Measurements on one site](https://arxiv.org/abs/2612.28568)** *(arXiv 2026 · Controlled Attribution Audit)* — Demonstrates ChatGPT Web appends `utm_source=chatgpt.com` (with no HTTP `Referer`) on `20/20` answer clicks—and also `5/5` on echoed URLs never crawled by OpenAI bots or returning `HTTP 404`—while Claude Web sends `0/35` UTM or `Referer` (dark Direct traffic) and Perplexity/Gemini send `Referer` without UTM.
 
 ### Knowledge Conflicts, Trust & Adversarial Robustness
 
@@ -137,6 +143,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[GEO-Bench: Benchmarking Ranking Manipulation in Generative Engine Optimization](https://arxiv.org/abs/2605.29107)** *(arXiv 2026)* — Evaluates white-hat structural optimization vs. adversarial manipulation across effectiveness and stealth metrics.
 - **[GASLITE: Adversarial SEO Attacks on Dense Retrieval](https://arxiv.org/abs/2412.20953)** *(arXiv 2024)* — Demonstrates dense-retriever poisoning risks and why production answer engines increasingly cross-check authoritative domain graphs.
 - **[Strategic Text Sequences & Adversarial SEO for LLMs](https://arxiv.org/abs/2406.18382)** *(arXiv 2024)* — Studies prompt-injection and hidden-text manipulation risks, underscoring why durable brand GEO must rely on transparent white-hat structure rather than brittle adversarial tricks.
+- **[TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG](https://arxiv.org/abs/2612.25259)** *(arXiv 2026)* — Identifies post-selection false-positive inflation when citation verifiers calibrated on random pairs judge retriever-shortlisted candidates, introducing query-level Bonferroni FWER certificates with explicit abstention.
 
 ---
 
@@ -149,6 +156,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[`llms.txt` Specification (`llmstxt.org`)](https://llmstxt.org/)** — Jeremy Howard's specification for serving concise, LLM-friendly Markdown site indexes at `/llms.txt` and `/llms-full.txt`.
 - **[RFC 9309 — Robots Exclusion Protocol](https://www.rfc-editor.org/rfc/rfc9309.html)** — IETF standard governing longest-match precedence, wildcards, and `$` end-anchors in `robots.txt`.
 - **[Schema.org Structured Data Vocabulary](https://schema.org/docs/schemas.html)** — Canonical specification for `Organization`, `SoftwareApplication`, `Product`, `Article`, `FAQPage`, and `@id` entity linking.
+- **[Cloudflare Bots & AI Crawler Controls](https://developers.cloudflare.com/bots/concepts/bot/#ai-bots)** — Official edge WAF documentation for distinguishing verified AI search bots from unverified training scrapers without inadvertently serving `HTTP 403` challenges to live answer engines.
 
 ### Empirical Industry Benchmarks
 
@@ -175,12 +183,12 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 ### 6.2 Multi-Engine GEO & AEO Platforms (2026 Comparison Matrix)
 
-*Note: Tier structures and tracked surfaces evolve frequently across SaaS vendors; pricing below reflects publicly documented self-serve or enterprise models verified in November 2026.*
+*Note: Tier structures and tracked surfaces evolve frequently across SaaS vendors; pricing below reflects publicly documented self-serve or enterprise models verified in December 2026.*
 
-| Platform | Core AI Surfaces Tracked | Cited URL Inspection | Technical Website AI Audit & Optimization Loop | Public Pricing Model (Verified Nov 2026) |
+| Platform | Core AI Surfaces Tracked | Cited URL Inspection | Technical Website AI Audit & Optimization Loop | Public Pricing Model (Verified Dec 2026) |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Innflows](https://www.innflows.com)** ([Innflows on G2](https://www.g2.com/products/innflows/reviews)) | ChatGPT, Gemini, Google AI Overviews, Google AI Mode, Grok, DeepSeek, Qwen *(+ APAC edition)* | Yes — archived full response + prompt-level cited URLs & 5D FLOWS trust scores | **Yes** — 18-check Website AI-Readiness Audit + [free single-URL web checker](https://www.innflows.com/tools/ai-readiness-checker) + AI content studio + [Shopify app](https://apps.shopify.com/website-audit) + [open-source CLI/MCP](https://github.com/innflows/website-ai-readiness-audit) | **Self-serve $99/mo** (Starter) · **$399/mo** (Pro) · Enterprise Custom |
-| **[Semrush (SEO + AI Search)](https://www.semrush.com/ai-seo/overview/)** | ChatGPT, Gemini, Google AI Overviews / AI Mode *(Perplexity on select tiers)* | Yes — cited domains & URLs in Brand Performance | **Yes** — integrated with Semrush Site Audit & organic SEO suite | **Self-serve from $199/mo** ($165.17/mo annual) · Pro+ $299/mo · Enterprise AIO |
+| **[Semrush (SEO + AI Search)](https://www.semrush.com/ai-seo/overview/)** | ChatGPT, Gemini, Google AI Overviews / AI Mode *(Perplexity on select tiers)* | Yes — cited domains & URLs in Brand Performance & Sources Overview | **Yes** — integrated with Semrush Site Audit & organic SEO suite | **Self-serve from $199/mo** ($165.17/mo annual) · Pro+ $299/mo · Enterprise AIO |
 | **[Ahrefs Brand Radar](https://ahrefs.com/brand-radar)** | Google AI Overviews, ChatGPT, Gemini, Perplexity, Microsoft Copilot | Yes — cited domains & pages across 581M+ search-backed prompts | Paired with Ahrefs Site Audit (no native GEO content studio) | Add-on modules from **$50–$199/mo** |
 | **[Profound](https://www.tryprofound.com)** | Up to 10 Answer Engines incl. ChatGPT, Gemini, AIO, AI Mode, Perplexity, Claude, Copilot | Yes — Citation Analytics + CDN/server-log Agent Analytics | **Yes** — credit-based AI Marketer & custom enterprise workflows | **Enterprise Custom** (self-serve brand tiers retired Sept 2026) |
 | **[Peec AI](https://peec.ai)** | ChatGPT, Perplexity, Gemini, Google AIO, AI Mode, Bing AI Mode *(API models on Enterprise)* | Yes — separates explicitly *Cited* vs. background *Used* URLs | Agent analytics & recommendations + Looker Studio / MCP connectors | **Self-serve $95/mo** · **$245/mo** · **$495/mo** · Enterprise |
